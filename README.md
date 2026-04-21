@@ -1,0 +1,1 @@
+A fully interactive car dealership web application developed with HTML, CSS, and JavaScript. It features dynamic car management, including adding, deleting, and viewing listings, showcasing strong DOM manipulation and front-end development skills.
